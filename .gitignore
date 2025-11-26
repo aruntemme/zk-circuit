@@ -1,0 +1,57 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Circom Build Artifacts
+# Compiled circuits
+multiplier_js/
+multiplier_cpp/
+*.wasm
+
+# R1CS (Rank-1 Constraint System) files
+*.r1cs
+
+# Symbol files
+*.sym
+
+# Powers of Tau ceremony files (large files)
+*.ptau
+
+# Proving and verification keys
+*.zkey
+
+# Witness files (generated during proof creation)
+*.wtns
+witness.wtns
+
+# Generated proofs and public inputs (examples can be kept)
+# Uncomment these if you want to track example proofs
+# proof.json
+# public.json
+# input.json
+
+# Verification key (auto-generated from circuit)
+# Uncomment if you want to track this
+# verification_key.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+
